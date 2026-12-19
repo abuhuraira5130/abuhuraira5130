@@ -33,11 +33,11 @@
     <clipPath id="barclip"><rect x="40" y="80" width="1120" height="24" rx="12"/></clipPath>
     <rect x="40" y="80" width="1120" height="24" rx="12" fill="#10131F"/>
     <g clip-path="url(#barclip)">
-      <rect x="40.0" y="80" width="775.2" height="24" fill="#00E5FF"/>
-      <rect x="814.7" y="80" width="178.4" height="24" fill="#2DFFB3"/>
-      <rect x="992.7" y="80" width="130.4" height="24" fill="#FFC400"/>
-      <rect x="1122.6" y="80" width="26.3" height="24" fill="#FF3D9A"/>
-      <rect x="1148.3" y="80" width="10.2" height="24" fill="#6EA8FF"/>
+      <rect x="40.0" y="80" width="772.3" height="24" fill="#00E5FF"/>
+      <rect x="811.8" y="80" width="182.0" height="24" fill="#2DFFB3"/>
+      <rect x="993.3" y="80" width="129.9" height="24" fill="#FFC400"/>
+      <rect x="1122.7" y="80" width="26.2" height="24" fill="#FF3D9A"/>
+      <rect x="1148.4" y="80" width="10.2" height="24" fill="#6EA8FF"/>
       <rect x="1158.0" y="80" width="2.4" height="24" fill="#FF8A3D"/>
       <rect x="-200" y="80" width="140" height="24" fill="#FFFFFF" fill-opacity="0.22" transform="skewX(-20)">
         <animate attributeName="x" from="-200" to="1300" dur="5s" repeatCount="indefinite"/>
@@ -45,10 +45,10 @@
     </g>
     <circle cx="49" cy="151" r="7" fill="#00E5FF"/>
     <text x="66" y="158" font-size="20" font-weight="700" fill="#F4F7FF">TypeScript</text>
-    <text x="370" y="158" text-anchor="end" font-size="20" font-weight="800" fill="#00E5FF">69.2%</text>
+    <text x="370" y="158" text-anchor="end" font-size="20" font-weight="800" fill="#00E5FF">68.9%</text>
     <circle cx="422" cy="151" r="7" fill="#2DFFB3"/>
     <text x="439" y="158" font-size="20" font-weight="700" fill="#F4F7FF">Python</text>
-    <text x="743" y="158" text-anchor="end" font-size="20" font-weight="800" fill="#2DFFB3">15.9%</text>
+    <text x="743" y="158" text-anchor="end" font-size="20" font-weight="800" fill="#2DFFB3">16.2%</text>
     <circle cx="795" cy="151" r="7" fill="#FFC400"/>
     <text x="812" y="158" font-size="20" font-weight="700" fill="#F4F7FF">CSS</text>
     <text x="1116" y="158" text-anchor="end" font-size="20" font-weight="800" fill="#FFC400">11.6%</text>
